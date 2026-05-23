@@ -26,6 +26,7 @@
     <PackageReference Include="AspNetCore.HealthChecks.MongoDb" />
     <PackageReference Include="AspNetCore.HealthChecks.NpgSql" />
     <PackageReference Include="AspNetCore.HealthChecks.Redis" />
+    <PackageReference Include="ErrorOr" />
 <PackageReference Include="Fluid.Core" />
     <PackageReference Include="Keycloak.AuthServices.Sdk" />
     <PackageReference Include="MailKit" />
@@ -46,6 +47,7 @@
     <PackageReference Include="Microsoft.Extensions.Telemetry" />
     <!-- Explicitly pinned to override the transitive dependency pulled in by MailKit — resolves a minor severity vulnerability. -->
     <PackageReference Include="MimeKit" />
+    <PackageReference Include="MongoDB.Bson" />
     <PackageReference Include="MongoDB.Driver" />
     <PackageReference Include="MongoDB.Driver.Core.Extensions.DiagnosticSources" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
@@ -68,5 +70,6 @@
     <PackageReference Include="Serilog.Sinks.OpenTelemetry" />
     <PackageReference Include="TickerQ" />
     <PackageReference Include="TickerQ.EntityFrameworkCore" />
+    <PackageReference Include="WolverineFx" />
   </ItemGroup>
 </Project>
